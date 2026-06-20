@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "@supabase/ssr": "^0.12.0",
+    "@supabase/supabase-js": "^2.108.2"
+  },
+  "name": "cricbuzz",
+  "version": "1.0.0",
+  "description": "Simple Streamlit cricket analytics project using Cricbuzz API and Supabase/PostgreSQL.",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
